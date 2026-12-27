@@ -2,7 +2,7 @@
 
 🇩🇪 In diesem Repository werde ich dokumentieren, wie ich die Shelly Minis der vierten Generation mit ESPHome flashe.
 
-Die Anleitungen sind auf Deutsch und auf [Englisch](Shelly-Mini-Gen4-ESPHome/README.md) verfügbar.
+Die Anleitungen sind auf Deutsch und auf [Englisch](../README.md) verfügbar.
 
 ## Anleitungen:
 - Shelly 1 Mini Gen4 (blaues Gehäuse) \[noch nicht verfügbar\]
