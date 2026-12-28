@@ -87,10 +87,10 @@ Datenblatt ESP32-C6: https://documentation.espressif.com/esp32-c6_datasheet_en.p
 
 #### 1. Sicherheit
 
-> [!WARNING] Achtung, Lebensgefahr!
+##### Achtung, Lebensgefahr!
 > Öffne den Shelly niemals, wenn er noch mit dem Stromnetz verbunden ist. Beachte, dass die Kondensatoren im Shelly auch nach dem Trennen der Spannungsversorgung noch über längere Zeit eine gefährliche Spannung halten können.
 
-> [!NOTE] Hinweis
+##### Hinweis
 > Es wird empfohlen, beim Öffnen des Shellys Schutzhandschuhe zu tragen, um die Verletzungsgefahr zu reduzieren, falls man mit dem Öffnungswerkzeug abrutscht.
 
 #### 2. Shelly öffnen
@@ -112,8 +112,7 @@ Auf der Rückseite befindet sich unter anderem der ESP, die Testpunke um den ESP
 Benutze die Beine des braunen Kondensators auf der Oberseite, um eine für dich ungefährliche Spannung in die Platine einzuspeißen, damit wir den ESP gefahrlos flashen können. Dazu stellst du dein Labornetzteil auf 5V und 300mA Strombegrenzung. Schalte aber den Spannungsausgang noch nicht ein. Nun verbindest du das Netzteil mit zwei Prüf- oder Krokodilklemmen mit den Beinen des braunen Kondensators. Der Kondensator hat meist auf der Minusseite eine weiße Markierung mit einem "-". Pass auf, dass sich Plus- und Minuspol deiner Klemmen nicht berühren.
 
 \#BILD EINFÜGEN\#
-
-> [!WARNING] Achtung!
+##### Achtung!
 > Achte unbedingt darauf, dass du hier Plus und Minus nicht vertauschst, da sonst der ESP zerstört werden kann oder aber der Kondensator explodiert.
 
 Du kannst an dieser Stelle die 5 Volt testweise aktivieren. Der ESP sollte etwa 60 mA benötigen und die Leuchtdiode D1 sollte mit der originalen Shelly-Firmware blinken. Du kannst die 5 Volt erstmal wieder ausschalten. Wenn die LED nicht blinkt, prüfe deine Verkabelung erneut.
@@ -130,7 +129,7 @@ Verbinde deinen USB-UART-Adapter mit deinem Computer. Stell sicher, dass alle re
 
 \#BILD EINFÜGEN\#
 
-> [!WARNING] Achtung!
+##### Achtung!
 > Die maximale Spannung an den Pins des ESP beträgt 3,6 Volt, stelle daher sicher, dass der USB-UART Adapter keinen höheren Spannungen an seinem TX/Transmit-Pin ausgibt, da der ESP sonst zerstört werden kann. Ist die Spannung höher, benötigst du einen Logiklevelwandler oder einen Spannungsteiler.
 
 \#BILD EINFÜGEN\#
@@ -138,7 +137,7 @@ Verbinde deinen USB-UART-Adapter mit deinem Computer. Stell sicher, dass alle re
 ---
 ### 6. ESPHome flashen
 
-> [!NOTE] Hinweis
+##### Hinweis
 > Bevor du die ESPHome-Firmware auf den Shelly flashst, sollest du die originale Firmware auf deinem Computer laden, wenn du sie irgendwann wieder auf den Shelly laden möchtest.  https://docs.espressif.com/projects/esptool/en/latest/esp32/esptool/basic-commands.html
 
 Zuerst musst du den ESP auf dem Shelly in den sogenannten "Joint download boot mode" versetzen. In diesem Zustand kannst du eine neue Firmware per UART auf den Chip laden. Dazu muss der BOOT-Pin / GPIO 9 auf Masse liegen, während der ESP startet.
@@ -147,13 +146,13 @@ Nimm also die Testspitze, die mit Masse verbunden ist, und halte sie auf den Tes
 
 \#BILD EINFÜGEN\#
 
-> [!NOTE] Hinweis
+##### Hinweis
 > Wenn der ESP im richtigen Boot-Modus ist, blinkt die LED D1 nicht und er benötigt etwa 15mA.
 > Wenn die LED D1 blinkt bzw. der Stromverbrauch wieder bei rund 60 mA ist, ist der ESP nicht im richtigen Boot-Modus und führt seine originale Firmware aus. Schalte in diesem Fall die 5 Volt nochmal aus, halte die Testspitze erneut an den Testpunkt von GPIO 9 und schalte die 5 Volt nochmal an.
 
 Nimm dir nun die beiden Testspitzen, die mit RX und TX deines USB-UART-Adapters verbunden sind und halte sie nun beide mit einer Hand auf die Testpunkte.
 
-> [!NOTE] Wichtig
+##### Wichtig
 > Du musst RX und TX von dem USB-UART-Adapter "über Kreuz" mit dem RX und TX Testpunkten verbinden. Also z.B. TX (Senden) vom USB-UART-Adapter muss mit dem RX (Empfangen) Testpunkt vom ESP verbunden werden.
 
 \#BILD EINFÜGEN\#
