@@ -1,6 +1,6 @@
 # Shelly 1 Mini Gen4
 
-\#BILD case\#
+![](https://github.com/DrFelixWeird/Shelly-Mini-Gen4-ESPHome/blob/main/Pictures/Shelly-1Mini-Gen4/case.jpg)
 
 ## Inhaltsverzeichnis
 1. Technische Daten
@@ -47,7 +47,7 @@ Datenblatt ESP32-C6: https://documentation.espressif.com/esp32-c6_datasheet_en.p
 
 ### 3. Pinbelegung intern
 
-\#BILD pcb_bottom\#
+![](https://github.com/DrFelixWeird/Shelly-Mini-Gen4-ESPHome/blob/main/Pictures/Shelly-1Mini-Gen4/pcb_bottom.png)
 
 #### Testpunkte:
 
@@ -96,23 +96,24 @@ Datenblatt ESP32-C6: https://documentation.espressif.com/esp32-c6_datasheet_en.p
 
 #### 5.2 Shelly öffnen
 
-\#BILD open_case\#
+![](https://github.com/DrFelixWeird/Shelly-Mini-Gen4-ESPHome/blob/main/Pictures/Shelly-1Mini-Gen4/open_case.png)
 
 Um den Shelly zu öffnen, hältst du ihn am besten so, dass die Öffnungen der Klemmen zu dir zeigen. Dann fährst du mit dem Spudger unter den grauen Klemmenblock und hebelst die untere Gehäusehälfte vorsichtig auf. Beachte, dass der Aufkleber auf der Rückseite möglicherweise die Gehäusehälften noch zusammenhält.
 
 Pass auf, dass du die kleine Plastikkappe für den Taster nicht verlierst. Sie liegt nur locker in der unteren Gehäusehälfte. Ist die untere Gehäusehälfte ab, kannst du die Platine aus der oberen Gehäusehälfte herausziehen.
 
-\#BILD pcb_top\#
+![](https://github.com/DrFelixWeird/Shelly-Mini-Gen4-ESPHome/blob/main/Pictures/Shelly-1Mini-Gen4/pcb_top.png)
 
 Auf der Vorderseite der Platine siehst du unter anderem den grauen Klemmenblock, das schwarze Relais, zwei gelbe und einen braunen Kondensator. Der braune Kondensator puffert die Spannung, bevor sie in den Spannungswandler geht, der die 3,3V für den ESP bereitstellt. Der Spannungswandler befindet sich unter dem Relais.
 
-\#BILD pcb_bottom\#
+![](https://github.com/DrFelixWeird/Shelly-Mini-Gen4-ESPHome/blob/main/Pictures/Shelly-1Mini-Gen4/pcb_bottom.png)
 
 Auf der Rückseite befindet sich unter anderem der ESP, die Testpunke um den ESP herum, eine Leuchtdiode (D1) und ein Taster (SW1).
 
 #### 5.3 Ersatzstromversorgung an den Shelly anschließen
 
 Benutze die Beine des braunen Kondensators auf der Oberseite, um eine für dich ungefährliche Spannung in die Platine einzuspeißen, damit wir den ESP gefahrlos flashen können. Dazu stellst du dein Labornetzteil auf 5V und 300mA Strombegrenzung. Schalte aber den Spannungsausgang noch nicht ein. Nun verbindest du das Netzteil mit zwei Prüf- oder Krokodilklemmen mit den Beinen des braunen Kondensators. Der Kondensator hat meist auf der Minusseite eine weiße Markierung mit einem "-". Pass auf, dass sich Plus- und Minuspol deiner Klemmen nicht berühren.
+
 ##### Achtung!
 > Achte unbedingt darauf, dass du hier Plus und Minus nicht vertauschst, da sonst der ESP zerstört werden kann oder der Kondensator explodiert.
 
@@ -128,12 +129,12 @@ Wenn die Firmware fertig ist, wirst du aufgefordert, deinen USB-UART-Adapter aus
 
 Verbinde deinen USB-UART-Adapter mit deinem Computer. Stell sicher, dass alle relevanten Treiber dafür installiert sind. Verbinde die Masse/Ground/GND deines Adapters mit der Masse deiner Ersatzspannungsversorgung. Verbinde RX und TX deines USB-UART-Adapters mit je einer Testspitze oder je einem Dupontkabel. Verbinde die dritte Testspitze oder Dupontkabel mit der gemeinsamen Masse.
 
-\#BILD setup1\#
+![](https://github.com/DrFelixWeird/Shelly-Mini-Gen4-ESPHome/blob/main/Pictures/Shelly-1Mini-Gen4/setup1.png)
 
 ##### Achtung!
 > Die maximale Spannung an den Pins des ESP beträgt 3,6 Volt, stelle daher sicher, dass der USB-UART Adapter keinen höheren Spannungen an seinem TX/Transmit-Pin ausgibt, da der ESP sonst zerstört werden kann. Ist die Spannung höher, benötigst du einen Logiklevelwandler oder einen Spannungsteiler.
 
-\#BILD setup3\#
+![](https://github.com/DrFelixWeird/Shelly-Mini-Gen4-ESPHome/blob/main/Pictures/Shelly-1Mini-Gen4/setup3.png)
 
 ---
 ### 6. ESPHome flashen
@@ -145,7 +146,7 @@ Zuerst musst du den ESP auf dem Shelly in den sogenannten "Joint download boot m
 
 Nimm also die Testspitze, die mit Masse verbunden ist, und halte sie auf den Testpunkt für GPIO 9 (Im Bild türkis eingefärbt). Schalte danach die 5 Volt Spannungsversorgung an. Dann kannst du die Testspitze wieder vom Testpunkt entfernen und beiseite legen.
 
-\#BILD boot_mode\#
+![](https://github.com/DrFelixWeird/Shelly-Mini-Gen4-ESPHome/blob/main/Pictures/Shelly-1Mini-Gen4/boot_mode.png)
 
 ##### Hinweis
 > Wenn der ESP im richtigen Boot-Modus ist, blinkt die LED D1 nicht und er benötigt etwa 15mA.
@@ -153,11 +154,12 @@ Nimm also die Testspitze, die mit Masse verbunden ist, und halte sie auf den Tes
 
 Nimm dir nun die beiden Testspitzen, die mit RX und TX deines USB-UART-Adapters verbunden sind und halte sie nun beide mit einer Hand auf die Testpunkte.
 
-\#BILD flashing\#
+![](https://github.com/DrFelixWeird/Shelly-Mini-Gen4-ESPHome/blob/main/Pictures/Shelly-1Mini-Gen4/flashing.png)
+
 ##### Wichtig
 > Du musst RX und TX von dem USB-UART-Adapter "über Kreuz" mit dem RX und TX Testpunkten verbinden. Also z.B. TX (Senden) vom USB-UART-Adapter muss mit dem RX (Empfangen) Testpunkt vom ESP verbunden werden.
 
-\#BILD setup2\#
+![](https://github.com/DrFelixWeird/Shelly-Mini-Gen4-ESPHome/blob/main/Pictures/Shelly-1Mini-Gen4/setup2.png)
 
 Mit deiner anderen Hand wählst du am Computer den USB-UART-Adapter aus und startest den Flash-Vorgang. Halte die RX und TX Testspitzen während des gesamten Flashvorgangs auf den Testpunkten, bis dir signalisiert wird, dass der Flashvorgang erfolgreich abgeschlossen ist.
 
