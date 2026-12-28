@@ -1,6 +1,7 @@
 # Shelly 1 Mini Gen4
 
-\#BILD EINFÜGEN\#
+\#BILD case\#
+
 ## Inhaltsverzeichnis
 1. Technische Daten
 2. Pinbelegung exten
@@ -46,7 +47,7 @@ Datenblatt ESP32-C6: https://documentation.espressif.com/esp32-c6_datasheet_en.p
 
 ### 3. Pinbelegung intern
 
-\#BILD EINFÜGEN\#
+\#BILD pcb_bottom\#
 
 #### Testpunkte:
 
@@ -85,7 +86,7 @@ Datenblatt ESP32-C6: https://documentation.espressif.com/esp32-c6_datasheet_en.p
 
 ### 5. Vorbereitung
 
-#### 1. Sicherheit
+#### 5.1 Sicherheit
 
 ##### Achtung, Lebensgefahr!
 > Öffne den Shelly niemals, wenn er noch mit dem Stromnetz verbunden ist. Beachte, dass die Kondensatoren im Shelly auch nach dem Trennen der Spannungsversorgung noch über längere Zeit eine gefährliche Spannung halten können.
@@ -93,46 +94,46 @@ Datenblatt ESP32-C6: https://documentation.espressif.com/esp32-c6_datasheet_en.p
 ##### Hinweis
 > Es wird empfohlen, beim Öffnen des Shellys Schutzhandschuhe zu tragen, um die Verletzungsgefahr zu reduzieren, falls man mit dem Öffnungswerkzeug abrutscht.
 
-#### 2. Shelly öffnen
+#### 5.2 Shelly öffnen
 
-\#BILD EINFÜGEN\#
+\#BILD open_case\#
 
 Um den Shelly zu öffnen, hältst du ihn am besten so, dass die Öffnungen der Klemmen zu dir zeigen. Dann fährst du mit dem Spudger unter den grauen Klemmenblock und hebelst die untere Gehäusehälfte vorsichtig auf. Beachte, dass der Aufkleber auf der Rückseite möglicherweise die Gehäusehälften noch zusammenhält.
 
 Pass auf, dass du die kleine Plastikkappe für den Taster nicht verlierst. Sie liegt nur locker in der unteren Gehäusehälfte. Ist die untere Gehäusehälfte ab, kannst du die Platine aus der oberen Gehäusehälfte herausziehen.
 
-\#BILD EINFÜGEN\#
+\#BILD pcb_top\#
 
 Auf der Vorderseite der Platine siehst du unter anderem den grauen Klemmenblock, das schwarze Relais, zwei gelbe und einen braunen Kondensator. Der braune Kondensator puffert die Spannung, bevor sie in den Spannungswandler geht, der die 3,3V für den ESP bereitstellt. Der Spannungswandler befindet sich unter dem Relais.
 
-Auf der Rückseite befindet sich unter anderem der ESP, die Testpunke um den ESP herum,  eine Leuchtdiode (D1) und ein Taster (SW1).
+\#BILD pcb_bottom\#
 
-#### 3. Ersatzstromversorgung an den Shelly anschließen
+Auf der Rückseite befindet sich unter anderem der ESP, die Testpunke um den ESP herum, eine Leuchtdiode (D1) und ein Taster (SW1).
+
+#### 5.3 Ersatzstromversorgung an den Shelly anschließen
 
 Benutze die Beine des braunen Kondensators auf der Oberseite, um eine für dich ungefährliche Spannung in die Platine einzuspeißen, damit wir den ESP gefahrlos flashen können. Dazu stellst du dein Labornetzteil auf 5V und 300mA Strombegrenzung. Schalte aber den Spannungsausgang noch nicht ein. Nun verbindest du das Netzteil mit zwei Prüf- oder Krokodilklemmen mit den Beinen des braunen Kondensators. Der Kondensator hat meist auf der Minusseite eine weiße Markierung mit einem "-". Pass auf, dass sich Plus- und Minuspol deiner Klemmen nicht berühren.
-
-\#BILD EINFÜGEN\#
 ##### Achtung!
-> Achte unbedingt darauf, dass du hier Plus und Minus nicht vertauschst, da sonst der ESP zerstört werden kann oder aber der Kondensator explodiert.
+> Achte unbedingt darauf, dass du hier Plus und Minus nicht vertauschst, da sonst der ESP zerstört werden kann oder der Kondensator explodiert.
 
 Du kannst an dieser Stelle die 5 Volt testweise aktivieren. Der ESP sollte etwa 60 mA benötigen und die Leuchtdiode D1 sollte mit der originalen Shelly-Firmware blinken. Du kannst die 5 Volt erstmal wieder ausschalten. Wenn die LED nicht blinkt, prüfe deine Verkabelung erneut.
 
-#### 4. Firmware vorbereiten
+#### 5.4 Firmware vorbereiten
 
 Erstelle im ESPHome Device Builder ein neues Gerät, wähle "Leere Konfiguration" und vergebe einen aussagekräftigen Namen. Kopiere nun die passende Beispielkonfiguration aus diesem Repository rein, speichere und klicke anschließend auf "Installieren". Wähle bei der Installationsart "An diesen Computer angeschlossen". Warte nun, bis die Firmware fertig gebaut wurde. Das kann ein paar Minuten dauern.
 
 Wenn die Firmware fertig ist, wirst du aufgefordert, deinen USB-UART-Adapter auszuwählen, um die Firmware auf den ESP zu flashen.
 
-#### 5. USB-UART-Adapter anschließen
+#### 5.5 USB-UART-Adapter anschließen
 
 Verbinde deinen USB-UART-Adapter mit deinem Computer. Stell sicher, dass alle relevanten Treiber dafür installiert sind. Verbinde die Masse/Ground/GND deines Adapters mit der Masse deiner Ersatzspannungsversorgung. Verbinde RX und TX deines USB-UART-Adapters mit je einer Testspitze oder je einem Dupontkabel. Verbinde die dritte Testspitze oder Dupontkabel mit der gemeinsamen Masse.
 
-\#BILD EINFÜGEN\#
+\#BILD setup1\#
 
 ##### Achtung!
 > Die maximale Spannung an den Pins des ESP beträgt 3,6 Volt, stelle daher sicher, dass der USB-UART Adapter keinen höheren Spannungen an seinem TX/Transmit-Pin ausgibt, da der ESP sonst zerstört werden kann. Ist die Spannung höher, benötigst du einen Logiklevelwandler oder einen Spannungsteiler.
 
-\#BILD EINFÜGEN\#
+\#BILD setup3\#
 
 ---
 ### 6. ESPHome flashen
@@ -144,7 +145,7 @@ Zuerst musst du den ESP auf dem Shelly in den sogenannten "Joint download boot m
 
 Nimm also die Testspitze, die mit Masse verbunden ist, und halte sie auf den Testpunkt für GPIO 9 (Im Bild türkis eingefärbt). Schalte danach die 5 Volt Spannungsversorgung an. Dann kannst du die Testspitze wieder vom Testpunkt entfernen und beiseite legen.
 
-\#BILD EINFÜGEN\#
+\#BILD boot_mode\#
 
 ##### Hinweis
 > Wenn der ESP im richtigen Boot-Modus ist, blinkt die LED D1 nicht und er benötigt etwa 15mA.
@@ -152,10 +153,11 @@ Nimm also die Testspitze, die mit Masse verbunden ist, und halte sie auf den Tes
 
 Nimm dir nun die beiden Testspitzen, die mit RX und TX deines USB-UART-Adapters verbunden sind und halte sie nun beide mit einer Hand auf die Testpunkte.
 
+\#BILD flashing\#
 ##### Wichtig
 > Du musst RX und TX von dem USB-UART-Adapter "über Kreuz" mit dem RX und TX Testpunkten verbinden. Also z.B. TX (Senden) vom USB-UART-Adapter muss mit dem RX (Empfangen) Testpunkt vom ESP verbunden werden.
 
-\#BILD EINFÜGEN\#
+\#BILD setup2\#
 
 Mit deiner anderen Hand wählst du am Computer den USB-UART-Adapter aus und startest den Flash-Vorgang. Halte die RX und TX Testspitzen während des gesamten Flashvorgangs auf den Testpunkten, bis dir signalisiert wird, dass der Flashvorgang erfolgreich abgeschlossen ist.
 
