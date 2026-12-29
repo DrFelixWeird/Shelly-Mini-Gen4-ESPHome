@@ -140,7 +140,7 @@ Verbinde deinen USB-UART-Adapter mit deinem Computer. Stell sicher, dass alle re
 ### 6. ESPHome flashen
 
 ##### Hinweis
-> Bevor du die ESPHome-Firmware auf den Shelly flashst, sollest du die originale Firmware auf deinem Computer laden, wenn du sie irgendwann wieder auf den Shelly laden möchtest.  https://docs.espressif.com/projects/esptool/en/latest/esp32/esptool/basic-commands.html
+> Bevor du die ESPHome-Firmware auf den Shelly flashst, kannst du die originale Firmware auf deinem Computer laden, wenn du sie irgendwann wieder auf den Shelly laden möchtest.  https://docs.espressif.com/projects/esptool/en/latest/esp32/esptool/basic-commands.html
 
 Zuerst musst du den ESP auf dem Shelly in den sogenannten "Joint download boot mode" versetzen. In diesem Zustand kannst du eine neue Firmware per UART auf den Chip laden. Dazu muss der BOOT-Pin / GPIO 9 auf Masse liegen, während der ESP startet.
 
