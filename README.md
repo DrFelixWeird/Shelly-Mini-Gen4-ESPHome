@@ -6,6 +6,6 @@ The instructions are available in [German](/German/README.md) and English.
 
 ## Instructions:
 
-- 🔴Shelly 1 Mini Gen4 (blue case) \[not available yet\]
-- 🔴Shelly EM Mini Gen4 (grey case) \[not available yet\]
-- 🔴Shelly 1PM Mini Gen4 (red case) \[not available yet\]
+- 🟢 [Shelly 1 Mini Gen4](/English/Shelly1MiniGen4.md) (blue case)
+- 🔴 Shelly EM Mini Gen4 (grey case) \[not available yet\]
+- 🔴 Shelly 1PM Mini Gen4 (red case) \[not available yet\]
