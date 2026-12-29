@@ -121,7 +121,7 @@ At this point, you can turn on the 5-volt power supply to test it. The ESP shoul
 
 #### 5.4 Preparing the Firmware
 
-In the ESPHome Device Builder, create a new device, select “Empty Configuration,” and give it a  name. Now copy the appropriate sample configuration from this repository into the field, save it, and then click “Install.” For the installation type, select “Connected to this computer.” Now wait until the firmware has finished building. This may take a few minutes.
+In the ESPHome Device Builder, create a new device, select “Empty Configuration,” and give it a  name. Now copy the appropriate example configuration from this repository into the field, save it, and then click “Install.” For the installation type, select “Connected to this computer.” Now wait until the firmware has finished building. This may take a few minutes.
 
 Once the firmware is ready, you'll be prompted to select your USB-UART adapter to flash the firmware onto the ESP.
 
